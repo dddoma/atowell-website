@@ -11,8 +11,10 @@ export const faqSources = [
   { name: "미국 NIDDK · 비만 약물치료와 장기 관리", url: "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity" },
   { name: "미국 마취과학회 등 · 수술 전 GLP-1 약물 관리 권고", url: "https://www.asahq.org/about-asa/newsroom/news-releases/2024/10/new-multi-society-glp-1-guidance" },
   { name: "미국 당뇨병학회 · 저혈당 대처", url: "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose" },
+  { name: "식품의약품안전처 · 마운자로 프리필드펜 5 mg 국내 허가사항", url: "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301984" },
+  { name: "식품의약품안전처 · 마운자로 바이알 2.5 mg 국내 허가사항", url: "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202503264" },
 ];
-export type FaqItem = { question: string; answer: string; refs: number[] };
+export type FaqItem = { question: string; refs: number[] } & ({ answer: string; sections?: never } | { answer?: never; sections: { title: string; paragraphs: string[] }[] });
 export type FaqCategory = { slug: string; title: string; intro: string; items: FaqItem[] };
 export const mounjaroFaqCategories: FaqCategory[] = [
 { slug: "before-starting", title: "시작하기 전 궁금한 점", intro: "치료 대상과 목표, 시작 전에 확인할 내용을 살펴봅니다.", items: [
@@ -22,7 +24,10 @@ export const mounjaroFaqCategories: FaqCategory[] = [
 { question: "시작하기 전에 어떤 검사와 확인이 필요한가요?", answer: "체중·키·허리둘레·혈압, 체중 변화와 식사, 복용약·과거질환·임신 가능성을 확인합니다. 혈당 또는 당화혈색소, 지질, 간·신장 기능 등은 병력과 최근 검사에 따라 선택합니다. 모든 사람이 같은 검사를 새로 받아야 하는 것은 아닙니다.", refs: [1,6] },
 { question: "현재 먹는 약이나 앓고 있는 질환이 있으면 사용할 수 있나요?", answer: "사용 가능한 경우도 있지만 약과 질환을 먼저 확인해야 합니다. 인슐린·설포닐우레아는 저혈당 위험 때문에 조정이 필요할 수 있고, 위 배출 지연은 일부 먹는 약의 흡수에 영향을 줄 수 있습니다. 갑상선 수질암의 본인·가족력, MEN2, 췌장염·담낭질환·심한 위장질환과 알레르기 병력 등을 반드시 알리고, 기존 약을 임의로 끊지 마세요.", refs: [1] },
 { question: "위고비나 다른 비만약을 쓰다가 마운자로로 바꿀 수 있나요?", answer: "변경을 상담할 수 있으나 약 사이에 동일한 용량 환산표는 없습니다. 마지막 투여일, 기존 용량·이상반응, 혈당과 치료 목적을 확인해 시작 용량과 날짜를 정합니다. 위고비 등 다른 GLP-1 계열 주사와 임의로 겹쳐 맞지 마세요.", refs: [1,6] },
-{ question: "임신을 준비하거나 수유 중이면 어떻게 해야 하나요?", answer: "국내 허가사항상 임신·수유 중에는 사용하지 않습니다. 임신을 원하거나 확인했다면 투여를 중단하고 처방 의료진에게 알려 중단 시점과 이후 관리 계획을 정하세요. 치료 중에는 피임이 필요하며, 먹는 피임약의 흡수에 영향을 줄 수 있어 추가 피임이나 다른 피임법을 상담하세요.", refs: [1] },
+{ question: "임신을 준비하거나 수유 중이면 어떻게 해야 하나요?", sections: [
+  { title: "임신 중이거나 임신을 준비할 때", paragraphs: ["임신 중에는 마운자로를 사용하지 않습니다. 임신을 계획한다면 프리필드펜 국내 허가사항에 따라 임신 시도 최소 1개월 전에 중단하도록 처방 의료진과 일정을 정하세요. 사용 중 임신을 확인했다면 투여를 중단하고 마지막 주사 날짜와 용량을 의료진에게 알려주세요. 당뇨병으로 처방받았다면 임신 중 혈당 관리와 대체 치료도 바로 상의하세요.","먹는 호르몬 피임약을 사용한다면 마운자로를 처음 맞은 뒤 4주간, 그리고 용량을 올릴 때마다 그 뒤 4주간 콘돔을 함께 쓰거나 먹지 않는 피임법으로 바꾸세요."] },
+  { title: "모유 수유 중일 때", paragraphs: ["국내 허가사항은 제품에 따라 다릅니다. 프리필드펜 5 mg을 한 번 투여한 연구에서는 모유에서 약이 검출되지 않거나 아주 적게 검출됐지만, 아기나 모유 생성에 미치는 영향은 확인되지 않았습니다. 2.5 mg 바이알은 국내 허가사항에서 수유 중 사용하지 않도록 안내합니다. 체중 감량을 위해 수유 중에 임의로 시작하거나 재개하지 말고, 처방 의료진에게 제품명과 용량을 알려 상담하세요."] },
+], refs: [9,10] },
 { question: "나이가 많아도 마운자로로 체중을 줄여도 되나요?", answer: "나이만으로 결정하지 않습니다. 비만으로 인한 건강 위험과 함께 근육·근력, 영양 섭취, 낙상 위험과 일상 기능을 평가합니다. 이미 마르거나 쇠약하고 식사량이 부족한 분은 추가 감량이 해로울 수 있어 기능 유지가 우선입니다.", refs: [1,4] },
 { question: "마운자로는 얼마나 오래 사용해야 하나요?", answer: "모두에게 정해진 몇 개월 과정은 없습니다. 비만은 지속 관리가 필요한 질환이므로 효과·이상반응·건강상태와 비용 부담을 보며 장기 사용 여부를 결정합니다. 목표에 도달하면 유지 치료나 중단 후 점검까지 함께 계획합니다.", refs: [5,6] },
 ] },
