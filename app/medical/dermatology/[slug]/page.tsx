@@ -1,3 +1,4 @@
+import MoisturizerGuide from "@/components/MoisturizerGuide";
 import { Fragment } from "react";
 import PatientMessageCopy from "@/components/PatientMessageCopy";
 import { fluAftercareMessage, shingrixAftercareMessage, gardasilAftercareMessage, coldSoreCareMessage, shinglesAftercareMessage, scalpSeborrheicMessage, drySkinCareMessage, isotretinoinGuideMessage, teenAcneGuideMessage, folliculitisCareMessage, postherpeticNeuralgiaMessage, athletesFootCareMessage, tineaCorporisCareMessage } from "@/data/patientGuideMessages";
@@ -167,6 +168,7 @@ export default async function Page({ params }: Props) {
           <div className={styles.guideAftercare}><h3>좋아진 뒤에도 손 보호를 계속하세요</h3><p>{section.guide.aftercare}</p></div>
           <p className={styles.guideVisit}>고름·심한 통증·열감·부기, 빠르게 번지는 붉어짐이나 발열이 있으면 빠른 진료가 필요합니다. 관리를 해도 낫지 않거나 자주 재발할 때도 다시 상담해 주세요. <a href="#visit">진료가 필요한 증상 보기 →</a></p>
         </>}
+        {slug === "atopic-dermatitis-care" && section.id === "moisturizing" && <MoisturizerGuide pagePath="/medical/dermatology/atopic-dermatitis-care" />}
         <Sources numbers={section.sources} />
       </section>
       {slug === "acne" && section.id === "treatment" && <aside id="teen-acne-care" className={styles.guideIntro} aria-labelledby="teen-acne-guide-intro">

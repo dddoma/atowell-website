@@ -5,8 +5,8 @@ export const atopicCareArticle: DermatologyArticle = {
   draft: false,
   publication: {
     publishedAt: "2026-10-08",
-    modifiedAt: "2026-10-08",
-    sourceCheckedAt: "2026-10-08",
+    modifiedAt: "2026-11-30",
+    sourceCheckedAt: "2026-11-30",
     medicalReviewCompleted: true,
     reviewerName: "권병현",
     reviewedAt: "2026-10-08",
@@ -49,17 +49,7 @@ export const atopicCareArticle: DermatologyArticle = {
     {
       id: "moisturizing",
       title: "3. 피부 장벽 관리 — 보습제는 좋아진 뒤에도 꾸준히 바르세요",
-      paragraphs: [
-        "보습제는 피부의 수분 손실을 줄이고 피부 장벽의 회복을 돕는 기본 관리입니다. 염증이 가라앉고 겉으로 좋아 보여도 보습은 계속해 주세요.",
-        "보습은 매일 이어가는 관리입니다. 다만 염증이 심할 때는 보습만으로 충분하지 않아 처방받은 염증 치료를 함께 해야 합니다.",
-      ],
-      bullets: [
-        "하루 두 번 이상, 건조함이 느껴지면 추가로 발라주세요.",
-        "목욕이나 샤워 후 물기를 가볍게 닦고, 피부가 아직 촉촉할 때 바로 발라주세요.",
-        "염증 부위뿐 아니라 주변의 건조한 피부에도 충분히 발라주세요.",
-        "향료가 없고 피부에 잘 맞는 제품을 선택하세요. 건조함이 심하면 크림이나 연고 형태가 도움이 될 수 있습니다.",
-      ],
-      sources: [3, 4],
+      sources: [3, 4, 5, 6],
     },
     {
       id: "daily-care",
@@ -90,6 +80,8 @@ export const atopicCareArticle: DermatologyArticle = {
     { title: "미국피부과학회(AAD) — Eczema treatment: Corticosteroids applied to the skin", url: "https://www.aad.org/public/diseases/eczema/childhood/treating/corticosteroids-applied-to-skin" },
     { title: "미국피부과학회(AAD) — Atopic dermatitis skin care", url: "https://www.aad.org/public/diseases/eczema/types/atopic-dermatitis/atopic-dermatitis-coping" },
     { title: "영국 NHS — Atopic eczema", url: "https://www.nhs.uk/conditions/atopic-eczema/" },
+    { title: "미국피부과학회(AAD) — Atopic dermatitis: Self-care", url: "https://www.aad.org/public/diseases/eczema/types/atopic-dermatitis/self-care" },
+    { title: "영국 NHS — Emollients", url: "https://www.nhs.uk/tests-and-treatments/emollients/" },
   ],
   related: [
     { title: "아토피피부염, 좋아졌다가 다시 가려운 이유", href: "/medical/dermatology/atopic-dermatitis" },
