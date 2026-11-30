@@ -48,6 +48,18 @@ export const vaccinationPrices = [
   { item: "캡박시브(PCV21, 폐렴)", detail: "1회", price: "170,000원" },
 ];
 
+export const moisturizerPrices = [
+  { item: "피지오겔 프로 인텐시브 크림 MD", detail: "100 mL", price: "35,000원" },
+  { item: "피지오겔 프로 인텐시브 크림 MD", detail: "200 mL", price: "68,000원" },
+  { item: "피지오겔 프로 인텐시브 로션 MD", detail: "200 mL", price: "40,000원" },
+  { item: "에스트라 크림 MD", detail: "100 g", price: "37,000원" },
+  { item: "에스트라 크림 MD", detail: "160 g", price: "58,000원" },
+  { item: "아토베리어 크림 MD", detail: "100 g", price: "35,000원" },
+  { item: "아토베리어 크림 MD", detail: "160 g", price: "55,000원" },
+  { item: "아토베리어 AI 크림 MD", detail: "160 g", price: "62,000원" },
+  { item: "아토베리어 로션 MD", detail: "300 g", price: "55,000원" },
+];
+
 export const aestheticPrices = [
   { item: "보톡스", detail: "미간(국산)", price: "30,000원" },
   { item: "보톡스", detail: "이마(국산)", price: "30,000원" },
@@ -100,14 +112,14 @@ export const documentPrices = [
 ];
 
 export const nonCoveredVisitFee = 15000;
-export const priceUpdatedAt = "2026-10-30";
+export const priceUpdatedAt = "2026-11-30";
 
-export const epePriceUpdatedAt = "2026-10-30";
+export const epePriceUpdatedAt = "2026-11-30";
 export const epePrices: { dose: string; quantity: string; price: number | null }[] = [
   { dose: "2mg", quantity: "2펜", price: 70000 },
   { dose: "4mg", quantity: "2펜", price: 110000 },
   { dose: "2mg+4mg Combo", quantity: "2펜+2펜", price: 180000 },
   { dose: "6mg", quantity: "4펜", price: 280000 },
-  { dose: "8mg", quantity: "4펜", price: null },
-  { dose: "10mg", quantity: "4펜", price: null },
+  { dose: "8mg", quantity: "4펜", price: 330000 },
+  { dose: "10mg", quantity: "4펜", price: 350000 },
 ];
